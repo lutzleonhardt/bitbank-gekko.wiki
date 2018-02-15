@@ -1,29 +1,19 @@
 # BitBankStrategy2
 
-# Iteration 1
+## Iteration 1
 
 ```
-if (featureSet.wavg_distance_to_midpoint_percent60min > 0
-                && featureSet.wavg_distance_to_midpoint_percent5min > 0
-                && featureSet.wavg_distance_to_midpoint_percent30min > 0
-                && featureSet.power_imbalance > 1
-                && featureSet.estimated_future_wavg_5 > 1
-                && featureSet.estimated_future_wavg_30 > 1
-                && featureSet.estimated_future_wavg_60 > 1
-                && featureSet.estimated_future_wavg_120 > 1
-            ) {
-                this.adviceLong()
-            } else if (featureSet.wavg_distance_to_midpoint_percent60min < 0
-                       && featureSet.wavg_distance_to_midpoint_percent5min < 0
-                       && featureSet.wavg_distance_to_midpoint_percent30min < 0
-                       && featureSet.power_imbalance < 1
-                       && featureSet.estimated_future_wavg_5 < 1
-                       && featureSet.estimated_future_wavg_30 < 1
-                       && featureSet.estimated_future_wavg_60 < 1
-                       && featureSet.estimated_future_wavg_120 < 1
-            ) {
-                this.adviceShort()
-            }
+    if (featureSet.power_imbalance > 1
+        && featureSet.wavg_distance_to_midpoint_percent60min > 0
+        && featureSet.estimated_future_wavg_5 > 1
+    ) {
+        this.adviceLong()
+    } else if (featureSet.wavg_distance_to_midpoint_percent60min < 0
+               && featureSet.power_imbalance < 1
+               && featureSet.estimated_future_wavg_5 < 1
+    ) {
+        this.adviceShort()
+    }
 ```
 
 [[/images/BitBankStrategy2-2.png]]
