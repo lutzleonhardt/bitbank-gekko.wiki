@@ -1,5 +1,3 @@
-# BitBankStrategy2
-
 ## Iteration 1
 
 ```
